@@ -1,0 +1,135 @@
+nav {
+  background-color:#fcbf49; 
+  backdrop-filter: blur(5px);      
+  display: flex;                  
+  justify-content: center;        
+  gap: 50px;                       
+  padding: 15px 0px;                 
+  position: fixed;                 
+  top: 0;
+  width: 100%;
+   z-index: 1000;  
+}
+
+
+nav a {
+  color:#fefae0;                    
+  text-decoration: none;           
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+
+nav a:hover {
+  color: #ffcc00;                  
+  transform: scale(1.1);           
+}
+
+
+body {
+  margin: 0;
+  padding-top: 60px;               
+  font-family: Arial, sans-serif;
+}
+#travel-stories{
+  text-align:center;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#travel-stories h2{
+  font-size:2rem;
+  color:#797d62;
+  margin-bottom:20px;
+}
+.story-container{
+  background:#023e8a;
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:40px;
+
+  width:50%;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+ 
+}
+.highlight-container{
+  background:#fff0f3;
+  width:80%;
+  border-radius:20px;
+  padding:30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+.story {
+  background: #f1e4f3;
+
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 700px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.story:hover {
+  transform: translateY(-3px);
+  
+}
+
+.story-container form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.story-container input[type="text"],.story-container input[type="email"],.story-container input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px ;
+  border: 1px solid #edbfb7;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+
+
+
+
+
+.story-container button {
+  background-color:  #cdb4db;
+  color: green;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 25px;
+  font-size: 15px;
+  font-weight: bold;
+
+  margin-top: 10px;
+}
+
+.story-container button:hover {
+  background-color: #a06cd5;
+}
+
+
+.highlight-container h2 {
+  text-align: center;
+  color: #cdb4db;
+}
+
+.highlight-container p {
+  color: #333;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.story h3 {
+  color: #003049;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+

@@ -1,0 +1,218 @@
+h1{
+    text-align:center;
+    font-weight:bolder;
+}
+p{
+    text-align:center;
+}
+
+ #one {
+  height: 100vh;                
+  display: flex;                
+  flex-direction: column;        
+  justify-content: center;       
+  align-items: center;          
+  text-align: center;           
+  
+  color:#94d2bd;
+
+
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://assets.zeezest.com/blogs/PROD_Beach-Banner_1646070281056.jpg') ;
+  background-size: cover;
+}
+
+#content{
+    display:none;
+}
+#exploreBtn {
+  background: linear-gradient(90deg, #ebc399, #feb47b);
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#exploreBtn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px rgba(255, 140, 0, 0.6);
+}
+
+nav {
+  background-color:#fcbf49; 
+  backdrop-filter: blur(5px);      
+  display: flex;                  
+  justify-content: center;        
+  gap: 50px;                       
+  padding: 15px 0px;                 
+  position: fixed;                 
+  top: 0;
+  width: 100%;
+  z-index: 1000;                   
+}
+
+
+nav a {
+  color:#fefae0;                    
+  text-decoration: none;           
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+
+nav a:hover {
+  color: #ffcc00;                  
+  transform: scale(1.1);           
+}
+
+
+body {
+  margin: 0;
+  padding-top: 60px;               
+  font-family: Arial, sans-serif;
+}
+
+#three {
+ background-color:#ade8f4;   
+  border-radius: 25px;                    
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); 
+  padding: 30px 40px;                    
+  margin: 40px auto;                      
+  width: 80%;                             
+  max-width: 900px;                       
+  text-align: left;
+  line-height: 1.6;
+}
+
+
+#three h2 {
+  text-align: center;
+  color: #004d40;       
+  margin-bottom: 20px;
+}
+
+
+#three ol {
+  
+  padding-left: 20px;
+}
+
+#three li {
+  margin-bottom: 10px;
+  font-size: 18px;
+  
+  color:#036666;
+}
+
+#featured-destinations {
+  background-color:#f5f7fa;        
+  padding: 60px 40px;
+  text-align: center;
+}
+
+#featured-destinations h2 {
+  font-size: 2.2em;
+  margin-bottom: 40px;
+  color: #246a73;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+
+.place {
+  background: #ccdbdc;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 350px;
+}
+
+.place:hover {
+
+  transform: scale(1.05);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+.place img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.place h3 {
+  margin: 15px 0 10px;
+  color: #0077b6;
+}
+
+.place p {
+  padding: 0 20px 20px;
+  color: #444;
+  line-height: 1.6;
+  font-size: 15px;
+}
+#newsletter {
+ 
+  background:#023e8a;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 15px;
+  margin: 50px auto;
+  max-width: 800px;
+  box-shadow: 0 5px 20px rgba(4, 5, 5, 0.4);
+}
+
+#newsletter h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+#newsletter p {
+  margin-bottom: 30px;
+}
+
+#newsletter input {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  width: 80%;
+  max-width: 300px;
+}
+
+#newsletter button {
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ffcc00;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+#newsletter button:hover {
+  transform: scale(1.05);
+}
+
+
+

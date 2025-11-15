@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <title>Tourism Website 1</title>
+        <link rel="stylesheet" href="style1.css">
+    </head>
+    <body>
+        <nav>
+                <a href="index.html">About</a>
+                <a href="blog.html">Blog </a>
+                <a href="destinations.html">Destinations</a>
+                <a href="guide.html">Guide</a>
+                <a href="stories.html">Stories</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+       <div id="one"> 
+        <h1>Welcome to Namma Kudla</h1>
+        <p>
+            Your gateway to unforgettable adventures and travel experiences
+            <br>
+            <button id="exploreBtn">Explore now</button>
+        </p>
+        </div> 
+        <div id="content"> 
+        <div id="two">
+            <p>
+                Kudla, the name for Mangaluru in the Tulu language, is a major port city on the Arabian Sea in the southwestern state of Karnataka. Its unique character stems from its location at the confluence of the Netravati and Gurupura rivers, its vibrant multicultural heritage, and its beautiful coastal landscape. 
+            </p>
+        </div>
+        <div id="heritage"> 
+        <div id="three">
+            <h2>Cultural heritage</h2>
+            <ol> 
+            <p> 
+                
+                    <li>
+                    Bhoota Aradhane: Also known as Daiva Aradhane, or spirit worship, this is a centuries-old tradition of the Tulu-speaking community. The ritual involves storytelling through rhythmic drumming and dancing, which leads to the impersonator being possessed by a spirit.
+                    </li>
+                    <li>
+                        Kambala: A traditional annual buffalo race held in the slushy rice fields of the region, this event is a significant cultural spectacle.
+                    </li>
+                  
+                    <li>
+                        Distinct cuisine: Mangalorean cuisine is known for its flavorful and authentic coastal dishes that use homemade spices. Signature dishes include Kori Rotti, Neer Dosa, Chicken Ghee Roast, and seafood curries.
+                    </li>
+                    <li>
+                        Festivals: The city celebrates many vibrant festivals, with Mangaluru Dasara being one of the most prominent. It features grand cultural programs at the Mangaladevi Temple. 
+                    </li>
+                </ol>
+                </div>
+            </p>
+            
+             <section id="featured-destinations">
+  <h2>Featured Destinations</h2>
+
+  <div class="destinations-grid">
+    <div class="place">
+      <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/72/89/46/photo4jpg.jpg?w=1200&h=700&s=1" alt="Panambur Beach">
+      <h3>Panambur Beach</h3>
+      <p>
+        Panambur Beach is a popular beach in Mangaluru, Karnataka, known for its cleanliness and fun activities like water sports, camel rides, and dolphin watching.
+      </p>
+    </div>
+
+    <div class="place">
+      <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/02/ba/11/d0/kadri-manjunatha-temple.jpg?w=900&h=-1&s=1" alt="Kadri Temple">
+      <h3>Kadri Temple</h3>
+      <p>
+        The Kadri Shree Manjunatha Temple is an ancient and revered temple dedicated to Lord Shiva, blending Hindu and Buddhist traditions.
+      </p>
+    </div>
+
+    <div class="place">
+      <img src="https://mangaloretourism.in/images/places-to-visit/header/st-aloysius-chapel-mangalore-tourism-entry-fee-timings-holidays-reviews-header.jpg" alt="St. Aloysius Chapel">
+      <h3>St. Aloysius Chapel</h3>
+      <p>
+        St. Aloysius Chapel is famous for its breathtaking frescoes and intricate artwork, making it one of Mangaluru’s most beautiful landmarks.
+      </p>
+    </div>
+  </div>
+</section>
+
+             <section id="newsletter"> 
+                <h2> Subscribe to our newsletter</h2>
+                <p>Get the latest updates, travel stories, and guides from Namma Kudla.</p>
+                <form id="subscribeForm">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="email" placeholder="Enter your email">
+                    <input type="number" placeholder="Enter your contact number">
+                    <button> Subscribe</button>
+                </form>
+             </section>
+             </div>
+             
+<script>
+  document.getElementById("exploreBtn").addEventListener("click", function() {
+    document.getElementById("one").style.display = "none";
+    document.getElementById("content").style.display = "block";
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+
+  document.getElementById("subscribeForm").addEventListener("submit", function(event) {
+
+    alert("Thank you for subscribing!");
+    this.reset(); 
+  });
+</script>
+
+    </body>
+</html>

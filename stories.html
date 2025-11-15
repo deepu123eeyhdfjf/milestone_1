@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>Tourism Website 5</title>
+        <link rel="stylesheet" href="style5.css">
+    </head>
+    <body>
+         <nav>
+                <a href="index.html">About</a>
+                <a href="blog.html">Blog </a>
+                <a href="destinations.html">Destinations</a>
+                <a href="guide.html">Guide</a>
+                <a href="stories.html">Stories</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+            <section id="travel-stories">
+                 <h2>Share Your Kudla Story</h2>
+     
+    <p>
+  Every traveler has a story to tell- from discovering hidden beaches to tasting the best street food in Kudla.
+  Your story could inspire others to explore more!
+</p>
+<div class="story-container"> 
+
+    
+      <form id="storyForm">
+        <input type="text" placeholder="Enter your name"required>
+        <input type="email" placeholder="Enter your email" required>
+        <textarea name="feedback"  placeholder="share your experience or story..." rows="5" required></textarea>
+     
+       
+        <br>
+        <label for="photo">Add a Photo:</label>
+       
+        <input type="file" id="photo" name="photo">
+       <br>
+        <button type="submit">Submit your story</button>
+        
+      </form>
+      </div>
+      <div class="highlight-container">
+      <h2>Traveler Highlights</h2>
+      <div class="story">
+        <h3>"A Walk Through Kudla's Coastal Charm"- by Asha D</h3>
+        <p>
+          "My trip to Kudla was filled with golden sunsets and the sound of waves.
+          The seafood stalls near Tannirbhavi Beach were absolutely delightful.
+          The locals were warm and welcoming, making my stay truly memorable."
+        </p>
+      </div>
+
+      <div class="story">
+        <h3>"Discovering Kudla's Culture" - by Vivek N</h3>
+        <p>
+          "From the traditional Yakshagana performances to serene temple visits,
+          Kudla offers a perfect blend of art, history, and nature.
+          I'll never forget the festival celebrations at Kadri Temple!"
+        </p>
+      </div>
+      </div>
+
+
+
+            </section>
+              <script>
+    document.getElementById("storyForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("Thank you for sharing your Kudla story! ");
+      this.reset();
+    })
+  </script>
+    </body>
+</html>
